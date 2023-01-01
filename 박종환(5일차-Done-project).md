@@ -1,0 +1,7 @@
+- board 레이아웃 추가 구현
+- board paging 기능 구현
+- list 레이아웃 구현
+- write 레이아웃 구현
+- view 레이아웃 구현
+- modify 레이아웃 구현
+- 조회수 (hit) 기능 학습
